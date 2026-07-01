@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0445/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 禪祖念佛集
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B32/B32n0183.xml
+    old_id: B32n0183
+hash: sha256:be421935c219145d717829666bae191cf08f5159687832ad33899fbe65c537e5

@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR6v0445/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6v0445_B_000-0541a, ed: B, 'n': 0541a, source_xml_id: B32.0183.0541a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0445_B_000-0541a01, ed: B, 'n': 0541a01}
+  - {type: line-break, offset: 0, content: '', id: KR6v0445_B_000-0541a02, ed: B, 'n': 0541a02}
+  - {type: variant, offset: 1170, length: 1, content: 兹, 補編: 玆}
+  - {type: variant, offset: 1664, length: 1, content: 騰, 補編: ''}
+  - {type: variant, offset: 1979, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 2267, length: 1, content: 兹, 補編: 玆}
+  - {type: variant, offset: 2374, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 3356, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 3384, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 4388, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 5330, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 8536, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 9447, length: 1, content: 已, 補編: 巳}
+  - {type: variant, offset: 10261, length: 1, content: 已, 補編: 巳}
+  body: []
+  back: []
+hash: sha256:0ea5a20de25af370e942df3b79828087721c907e28658efeeedb5714e6ec5dc9
