@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0445/v1
 canonical_location: https://kanripo.org/bkk/KR6v0445/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 禪祖念佛集
   source:
@@ -19,13 +19,13 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0445_000.yaml, hash: 'sha256:be421935c219145d717829666bae191cf08f5159687832ad33899fbe65c537e5'}
-  - {seq: 2, filename: KR6v0445_002.yaml, hash: 'sha256:e4f70942e89b81d299b8c2d0c6d5bc2b6bc785c798a63ac5ca91bae5642ea358'}
-  - {seq: 3, filename: KR6v0445_003.yaml, hash: 'sha256:fd871bde8038659942d89ecd2aff905c66f798af155a67465fdbc8a70acac0b9'}
-  - {seq: 2, filename: KR6v0445_002.yaml, hash: 'sha256:e4f70942e89b81d299b8c2d0c6d5bc2b6bc785c798a63ac5ca91bae5642ea358'}
+  - {seq: 2, filename: KR6v0445_002.yaml, hash: 'sha256:332f64dca87f17aac7d45ff2107872bb3b7b761a2be9bee0635943621013f899'}
+  - {seq: 3, filename: KR6v0445_003.yaml, hash: 'sha256:4d4f54f0b66543e0d96b78caa962306bf4500e9a4a21775d1c05fceb9ebb2e25'}
+  - {seq: 2, filename: KR6v0445_002.yaml, hash: 'sha256:332f64dca87f17aac7d45ff2107872bb3b7b761a2be9bee0635943621013f899'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0445_000.markers.yaml, hash: 'sha256:0ea5a20de25af370e942df3b79828087721c907e28658efeeedb5714e6ec5dc9'}
-  - {seq: 2, role: markers, filename: assets/KR6v0445_002.markers.yaml, hash: 'sha256:73bc319d80211ebce2b29214cf38827f2097575cc842561e894d3784691e2016'}
-  - {seq: 3, role: markers, filename: assets/KR6v0445_003.markers.yaml, hash: 'sha256:60b6feae9897ea4eba0fc0eea4e1bf8d788c7fbb601d8029d7514c9298854deb'}
+  - {seq: 2, role: markers, filename: assets/KR6v0445_002.markers.yaml, hash: 'sha256:dff12328a89ebb050ca61eb4e3d5df81546b5022e2d9ac8cfcfbac62a31b135e'}
+  - {seq: 3, role: markers, filename: assets/KR6v0445_003.markers.yaml, hash: 'sha256:b48f72bd97de1e85d9ec04ddecbd6554baa6daad1d4d47f24e3d8f15bdd77d41'}
 table_of_contents:
 - ref:
     seq: 2
@@ -587,4 +587,7 @@ table_of_contents:
   label: 聖德太子
   type: mulu
   level: 1
-hash: sha256:a6d048f991f041373da451c8d6bb3c75ebbc4d077200190e0b0d69654d87c1cd
+hash: sha256:8c737aca4b29db0833e1531a1fc7803350a17085819932ae3395f4845b8f9682
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
